@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://www.barnum-evenement.fr/sitemap.xml
+Sitemap: https://barnum-evenement.fr/sitemap.xml
