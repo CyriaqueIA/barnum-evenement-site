@@ -7,6 +7,8 @@
 - SIREN : 101 427 235 — RCS Le Havre
 - Capital social : 1 000 €
 - Siège et dépôt : 40 rue de la Libération, 76700 Gainneville, France
+- Second point d'accueil : Cauville-sur-Mer (interlocuteur : Damien)
+- Activité : 424 événements équipés en 2026
 - Téléphone : 06 98 43 09 92 (Mehdi) / 06 23 89 32 98 (Damien)
 - E-mail : contact@barnum-evenement.fr
 - Site : https://barnum-evenement.fr
@@ -15,24 +17,28 @@
 Le Havre, Gainneville, Gonfreville-l'Orcher, Montivilliers, Fécamp, Étretat, Honfleur, Rouen, Dieppe, Caen, Deauville, Lisieux et toute la Normandie.
 
 ## Dimensionnement des structures
-- Repas assis : 1 m² par personne au minimum, 1,2 à 1,5 m² pour un confort optimal avec service.
-- Réception debout : 0,5 à 1 m² par personne.
-- 32 m² (4 × 8 m) : 30 à 40 personnes debout.
-- 72 m² (6 × 12 m) : 70 à 100 personnes debout, ou 50 convives assis avec piste de danse.
-- 96 à 150 m² : 70 à 100 convives assis.
-- 200 m² : 100 convives assis avec piste de danse et buffet.
+- Repas assis (tables rectangulaires) : 1 m² par personne.
+- Tables rondes ou espace danse : 1,5 m² par personne.
+- Cocktail debout : 0,5 m² par personne.
+- Conférence en rangées : 0,7 m² par personne.
+- Zones annexes : piste de danse 0,3 à 0,4 m² par invité, buffet 10 à 15 m², bar 10 m².
+- Chapiteau 4 × 8 m (32 m²) : 21 convives aux tables rondes, 32 en repas assis, 64 debout.
+- Chapiteau 5 × 10 m (50 m²) : 33 convives aux tables rondes, 50 en repas assis, 100 debout.
+- Chapiteau 5 × 12 m (60 m²) : 40 convives aux tables rondes, 60 en repas assis, 120 debout.
+- Chapiteau 6 × 12 m (72 m²) : 48 convives aux tables rondes, 72 en repas assis, 144 debout.
+- Chapiteau 8 × 12 m (96 m²) : 64 convives aux tables rondes, 96 en repas assis, 192 debout.
+- Chapiteau 8 × 16 m (128 m²) : 85 convives aux tables rondes, 128 en repas assis, 256 debout.
 - Hauteur libre recommandée : 2,30 m sous sablière pour une structure décorée.
 
-## Normes et sécurité (CTS)
-- Conformité à l'arrêté ministériel du 23 janvier 1985 (chapiteaux, tentes et structures).
-- Toiles ignifugées classement M2 — norme NF P92-507.
-- Registre de sécurité tenu pour chaque structure.
-- Certificat de montage remis sur demande, contrôlable par la commission de sécurité (BVCTS).
+## Sécurité
+- Toiles classées M2 (réaction au feu) selon leur fabricant ; ce classement est défini par la norme NF P92-507.
+- Ancrage et lestage posés par notre équipe selon les règles de l'art.
+- Événement recevant du public : la réglementation des chapiteaux, tentes et structures (arrêté du 23 janvier 1985) peut s'appliquer ; renseignez-vous auprès de votre mairie.
 
-## Résistance au vent (littoral normand)
-- Structures homologuées pour un vent jusqu'à 80 km/h.
+## Vent et fixation (littoral normand)
+- Limite de vent de 80 km/h fixée par notre équipe d'après les recommandations des fabricants, plus basse selon le modèle et les conditions de pose.
 - Sol meuble : pieux d'ancrage acier de 60 à 80 cm par pied.
-- Sol dur : lestage de 80 à 150 kg par pied selon la taille et l'exposition.
+- Sol dur : lestage de 20 à 150 kg par pied selon la taille et l'exposition.
 - Parois positionnées côté vent dominant, retirables en cours de soirée.
 
 ## Pack mariage clé en main
@@ -44,12 +50,21 @@ Chapiteau cristal, plancher bois isolant, tables rondes, chaises Napoléon, vais
 - Mise à disposition du vendredi au lundi pour les réceptions de week-end.
 - Livraison depuis Gainneville avec forfait kilométrique selon la distance.
 
-## Tarifs indicatifs (week-end, structure montée)
-- 4 × 8 m (32 m²) : 180 à 320 €
-- 6 × 12 m (72 m²) : 450 à 750 €
-- 8 × 12 m (96 m²) : 650 à 1 000 €
-- 10 × 15 m (150 m²) : 1 000 à 1 600 €
-- 10 × 20 m (200 m²) : 1 400 à 2 300 €
+## Tarifs (structure seule, au week-end, d'après le catalogue)
+- Barnum 3x6m : 75€ le week-end
+- Barnum 4x6m : 100€ le week-end
+- Barnum 3x8m : 280€ le week-end avec pose et dépose
+- Barnum 5x6m : 125€ le week-end
+- Barnum 4x8m : 120€ le week-end
+- Barnum 6x6m : 186€ le week-end
+- Chapiteau 5x8m : 140€ le week-end
+- Barnum 5x10m : 155€ le week-end
+- Barnum 5x12m : 175€ le week-end
+- Barnum 6x10m : à partir de 276€ le week-end
+- Barnum 6x12m : à partir de 320€ le week-end
+- Chapiteau 8x12m : Sur devis
+- Chapiteau 8x16m : Sur devis
+- Livraison, montage et démontage : sur devis (montage et démontage inclus pour les structures de plus de 60 m²).
 
 ## Pages de référence
 - Accueil : https://barnum-evenement.fr/
