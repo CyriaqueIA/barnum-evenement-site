@@ -1,4 +1,23 @@
+# Tous les robots : tout le site sauf l'administration.
 User-agent: *
+Allow: /
+Disallow: /admin
+
+# Robots des moteurs de recherche et des assistants IA, nommés explicitement (mêmes règles).
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Mistral-User
 Allow: /
 Disallow: /admin
 
